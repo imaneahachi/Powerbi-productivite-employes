@@ -2,7 +2,7 @@
 
 Tableau de bord interactif Power BI pour suivre la productivité et l'engagement des employés et identifier les tendances clés.
 
-> **Mini-projet n°7** — Bases de données avancées (LST IDDL – S6)
+> **Mini-projet** -- Bases de données avancées (LST IDDL – S6)
 > Faculté des Sciences et Techniques d'Al-Hoceima, Université Abdelmalek Essaâdi
 > Encadrant : Pr. M. Fariss
 
