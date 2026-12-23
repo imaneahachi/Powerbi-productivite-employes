@@ -6,7 +6,7 @@ Tableau de bord interactif Power BI pour suivre la productivité et l'engagement
 > Faculté des Sciences et Techniques d'Al-Hoceima, Université Abdelmalek Essaâdi
 > Encadrant : Pr. M. Fariss
 
-**Réalisé par :** _[Nom Prénom 1]_ et _[Nom Prénom 2]_
+**Réalisé par :** Imane Ahachi et Aya Qataoui
 
 ---
 
@@ -23,10 +23,13 @@ Créer un tableau de bord interactif permettant de :
 
 ```
 .
-├── projetBD.pbix        # Rapport Power BI (2 pages)
+├── projetBD.pbix            # Rapport Power BI (2 pages)
+├── Rapport_du_projet.pdf    # Compte rendu
+├── dataset/
+│   ├── Extended_Employee_Performance_and_Productivity_Data.csv
+│   └── Lien du dataset.txt  # Lien vers la source Kaggle
 ├── docs/
-│   ├── rapport.pdf      # Compte rendu (10 pages max)
-│   └── screenshots/     # Captures d'écran des pages du rapport
+│   └── screenshots/         # Captures d'écran des pages du rapport
 ├── README.md
 └── .gitignore
 ```
@@ -34,7 +37,7 @@ Créer un tableau de bord interactif permettant de :
 ## 🗂️ Données
 
 - **Table principale :** `Employees` (une ligne par employé)
-- **Source :** _[à compléter : nom du dataset, lien Kaggle / UCI / autre]_
+- **Source :** [Employee Performance and Productivity Data](https://www.kaggle.com/datasets/mexwell/employee-performance-and-productivity-data) (Kaggle)
 - **Colonnes utilisées :** `Employee_ID`, `Department`, `Gender`, `Age`, `Job_Title`, `Years_At_Company`, `Performance_Score`, `Monthly_Salary`, `Work_Hours_Per_Week`, `Projects_Handled`, `Remote_Work_Frequency`, `Employee_Satisfaction_Score`
 - **Mesures DAX :** `%_Faible` et `%_Performant` (répartition des employés par niveau de satisfaction)
 
@@ -97,4 +100,4 @@ Créer un tableau de bord interactif permettant de :
 
 ## 📄 Licence
 
-Projet académique. _[Ajouter une licence si besoin, par exemple MIT.]_
+Projet académique.
