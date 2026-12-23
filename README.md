@@ -1,4 +1,4 @@
-# 📊 Analyse de la productivité des employés — Power BI
+# 📊 Analyse de la productivité des employés -- Power BI
 
 Tableau de bord interactif Power BI pour suivre la productivité et l'engagement des employés et identifier les tendances clés.
 
