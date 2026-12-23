@@ -1,0 +1,11 @@
+# Power BI - fichiers temporaires et locaux
+.pbi/
+*.pbix.tmp
+~$*
+cache.abf
+localSettings.json
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
