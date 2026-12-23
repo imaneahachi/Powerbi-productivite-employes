@@ -96,7 +96,3 @@ Créer un tableau de bord interactif permettant de :
 
 - Power BI Desktop (modélisation, DAX, visualisation)
 - Git / GitHub (versionnement)
-
-## 📄 Licence
-
-Projet académique.
