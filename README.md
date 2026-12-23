@@ -24,7 +24,6 @@ Créer un tableau de bord interactif permettant de :
 ```
 .
 ├── projetBD.pbix            # Rapport Power BI (2 pages)
-├── Rapport_du_projet.pdf    # Compte rendu
 ├── dataset/
 │   ├── Extended_Employee_Performance_and_Productivity_Data.csv
 │   └── Lien du dataset.txt  # Lien vers la source Kaggle
